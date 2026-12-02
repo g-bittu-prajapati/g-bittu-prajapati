@@ -1,91 +1,66 @@
-# 👋 Hey, I'm Bittu Kumar!
+# Hi there, I'm Bittu Kumar 👋
 
-### 💻 Web Developer | PHP & Laravel Developer
+### Web Developer | PHP Developer | Laravel Developer
 
-I’m a passionate web developer who loves building modern websites, exploring new technologies, and turning creative ideas into practical digital experiences.
+Welcome to my GitHub profile!
 
-🌐 **Explore My Portfolio:** [bittu-portfolio-seven.vercel.app](https://bittu-portfolio-seven.vercel.app/)
+I'm a passionate web developer interested in creating useful, responsive, and user-friendly web applications. I enjoy learning new technologies, exploring development concepts, and improving my coding skills.
 
----
+## About Me
 
-## 🚀 About Me
+- I'm interested in Web Development and Software Development.
+- I work with PHP and Laravel.
+- I'm learning modern backend and frontend development.
+- I enjoy working with databases and building web applications.
+- I believe in continuous learning and practical experience.
+- I'm always interested in exploring new technologies and opportunities.
 
-- 💻 Interested in building modern and responsive web applications.
-- 🌱 Currently improving my backend and frontend development skills.
-- ⚡ Passionate about PHP, Laravel, JavaScript, and web technologies.
-- 🎨 Interested in clean UI/UX and modern website design.
-- 🔍 Love learning new things and solving development challenges.
-- 🤝 Open to collaboration and exciting development opportunities.
+## Technical Skills
 
----
+- **Programming Languages:** PHP, JavaScript
+- **Frontend:** HTML, CSS, Bootstrap, Tailwind CSS
+- **Backend:** PHP, Laravel
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, XAMPP
 
-## 🛠️ Tech Stack
+## What I'm Currently Learning
 
-**Languages**
+- Laravel MVC Architecture
+- Authentication and Authorization
+- Middleware and Routing
+- Database Relationships and Queries
+- Backend Development
+- Writing clean and maintainable code
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+## My Interests
 
-**Frameworks & Styling**
+- Web Application Development
+- Backend Development
+- Frontend Development
+- Database Management
+- Problem Solving
+- Learning New Technologies
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+## Projects
 
-**Database & Tools**
+I enjoy working on practical projects to improve my programming knowledge and development experience.
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+You can explore my work here:
 
----
+- **Portfolio:** https://bittu-portfolio-seven.vercel.app/
+- **GitHub Repositories:** https://github.com/g-bittu-prajapati?tab=repositories
 
-## 🌟 What I Do
+## Connect With Me
 
-- 🌐 Website Development
-- ⚙️ Backend Development
-- 🎨 Frontend Development
-- 📱 Responsive Web Design
-- 🗄️ Database Management
-- 🔐 Authentication & Application Development
+- **GitHub:** https://github.com/g-bittu-prajapati
+- **Portfolio:** https://bittu-portfolio-seven.vercel.app/
 
----
+## My Goal
 
-## 📂 My Projects
-
-I enjoy creating projects that help me learn, experiment, and improve my development skills.
-
-🔗 **[Explore My GitHub Repositories](https://github.com/g-bittu-prajapati?tab=repositories)**
-
-🌐 **[Visit My Portfolio](https://bittu-portfolio-seven.vercel.app/)**
+My goal is to become a skilled full-stack web developer, build meaningful applications, and continuously improve my technical knowledge through real-world experience.
 
 ---
 
-## 📊 GitHub Analytics
+**Thank you for visiting my GitHub profile!**
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=g-bittu-prajapati&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=g-bittu-prajapati&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=g-bittu-prajapati&theme=tokyonight&hide_border=true)
-
----
-
-## 🤝 Connect With Me
-
-🌐 **Portfolio:** [Visit Website](https://bittu-portfolio-seven.vercel.app/)
-
-💻 **GitHub:** [g-bittu-prajapati](https://github.com/g-bittu-prajapati)
-
----
-
-## 💭 My Philosophy
-
-> "Great things are built one line of code at a time."
-
-⭐ Thanks for visiting my profile!
-
-**Keep Learning. Keep Coding. Keep Growing. 🚀**
+"Keep Learning, Keep Building, Keep Growing."
